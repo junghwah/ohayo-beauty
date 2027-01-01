@@ -49,5 +49,5 @@ Allow: /
 User-agent: Daum
 Allow: /
 
-# 사이트맵 (예정 주소: GitHub Pages 게시 후 실제 주소와 같은지 확인하세요)
+# 사이트맵
 Sitemap: https://junghwah.github.io/ohayo-beauty/sitemap.xml
